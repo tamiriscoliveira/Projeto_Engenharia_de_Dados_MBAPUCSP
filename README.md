@@ -1,5 +1,5 @@
-# Projeto_Engenharia_de_Dados_MBAPUCSP
-Projeto final da aula de Engenharia de Dados do MBA-PUCSP
+# Projeto de DataLake 
+Projeto final da aula de Engenharia de Dados contrução de um DataLake
 
 # Lakehouse de e-commerce com Neon (PostgreSQL)
 
