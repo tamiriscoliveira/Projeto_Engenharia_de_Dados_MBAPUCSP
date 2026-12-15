@@ -1,43 +1,43 @@
 # Data Lake Project
 
-Final project for the Data Lake construction.
+Projeto final construção de um DataLake
 
-# E-commerce Lakehouse with Neon (PostgreSQL) 
+## Lakehouse de e-commerce com Neon (PostgreSQL)
 
-Academic project: Sales, delivery, and review analysis using Olist's public dataset (Kaggle).
+Trabalho acadêmico: análise de vendas, entregas e avaliações com o dataset público da Olist (Kaggle).
 
-## Architecture and Concepts
+## Arquitetura e conceito
 
-# Why separate data into Bronze, Silver, and Gold layers?
+CSV → Bronze (Parquet no Google Drive) → Silver (Neon) → Gold (Neon) → Gráficos
 
-To organize data according to its processing stage: raw, cleaned, and ready for analysis. This approach makes it possible to redo data processing without losing the original data.
+Por que separar em bronze, silver e gold? Para organizar o dado por estágio: bruto, tratado e pronto para análise. Assim é possível refazer o tratamento sem perder o original.
 
-# What are fact and dimension tables?
+O que são a tabela fato e as dimensões? A fato é o centro do modelo estrela e guarda os números das vendas (preço, frete, prazo, atraso e nota). As dimensões descrevem o contexto: cliente, produto, vendedor e data.
 
-The fact table is the center of the star schema and stores sales-related metrics (price, shipping cost, delivery time, delays, and review scores). Dimension tables provide context: customer, product, seller, and date.
+Por que o Neon sozinho não é um lakehouse? Porque ele é um banco PostgreSQL, e um lakehouse também guarda arquivos em formato aberto num armazenamento separado. Neste projeto, a bronze está em Parquet no Google Drive, e a silver e a gold estão no Neon. É uma versão simplificada; formatos como Delta Lake ou Iceberg seriam um próximo passo.
 
-# Why isn't Neon alone a lakehouse?
+Atraso causa nota baixa? Os dados mostram apenas uma associação: pedidos atrasados têm nota média de cerca de 2,3, contra 4,3 no prazo. Para afirmar causa, seria preciso descartar outros fatores, como problemas com o produto ou o vendedor.
 
-Because Neon is a PostgreSQL database, whereas a lakehouse also stores files in open formats within separate storage. In this project, the Bronze layer is stored in Parquet format on Google Drive, while the Silver and Gold layers are stored in Neon. This is a simplified implementation; formats such as Delta Lake or Iceberg would be a logical next step.
+## Tecnologias
 
-# Do delivery delays cause lower review scores?
+Google Colab, Python, DuckDB, Neon PostgreSQL, Matplotlib
 
-The data shows only an association: delayed orders have an average review score of approximately 2.3, compared to 4.3 for on-time deliveries. To establish causation, other factors, such as product or seller-related issues, would need to be ruled out.
+## Como executar
 
+1. Baixei o dataset da Olist e coloquei os CSVs em lakehouse-mbapucsp/raw no Drive.
+2. Criei os schemas no Neon: CREATE SCHEMA silver; CREATE SCHEMA gold;
+3. Criei o segredo NEON_URL no Colab.
+4. Executei o notebook de cima para baixo.
 
-# Technologies
-Google Colab, Python, DuckDB, Neon PostgreSQL, Matplotlib.
+## Principais resultados
 
-# How to Run
-1. Downloaded the Olist dataset and placed the CSV files in lakehouse-mbapucsp/raw on Google Drive.
-2. Created the schemas in Neon: CREATE SCHEMA silver; CREATE SCHEMA gold;
-3. Created the NEON_URL secret in Google Colab.
-4. Executed the notebook from top to bottom.
+- SP lidera as vendas.
+- O prazo médio de entrega vai de cerca de 9 dias (SP) a 29 (RR).
+- Nota média: cerca de 4,3 no prazo e 2,3 com atraso.
 
-# Key Findings
-- São Paulo (SP) leads in sales.
-- Average delivery time ranges from approximately 9 days (SP) to 29 days (RR).
-- Average review score: approximately 4.3 for on-time deliveries and 2.3 for delayed deliveries.
+## Limitações
+
+Dados históricos; geolocalização, pagamentos e tradução de categorias não foram usados na análise; a relação entre atraso e nota não prova causa.
 
 ## Team Members
 
