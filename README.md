@@ -39,6 +39,6 @@ não foram usados na análise; a relação entre atraso e nota não prova causa.
 - Nome: Gabriel Renato Silva de Carvalho  RA ra00376591
 - Nome: Tamiris Coutinho de Oliveira      RA ra00374724
 
-**Curso:** MBA em Engenharia de Dados, PUC-SP
-**Disciplina:** Engenharia de Dados
-**Professor(a):** Daniel de Souza Carvalho
+Curso: MBA em Engenharia de Dados, PUC-SP
+Disciplina: Engenharia de Dados
+Professor(a): Daniel de Souza Carvalho
