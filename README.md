@@ -44,6 +44,6 @@ não foram usados na análise; a relação entre atraso e nota não prova causa.
 | Gabriel Renato Silva de Carvalho  | ra00376591 |
 | Tamiris Coutinho de Oliveira      | ra00374724 |
 
-## Curso: MBA em Engenharia de Dado - PUC-SP
+## Curso: MBA em Engenharia de Dados - PUC-SP
 - Disciplina: Engenharia de Dados
 - Professor(a): Daniel de Souza Carvalho
