@@ -41,8 +41,8 @@ não foram usados na análise; a relação entre atraso e nota não prova causa.
 
 | Nome | RA |
 |---|---|
-| Gabriel Renato Silva de Carvalho  | ra00376591 |
-| Tamiris Coutinho de Oliveira      | ra00374724 |
+| Gabriel Renato Silva de Carvalho  | 00376591 |
+| Tamiris Coutinho de Oliveira      | 00374724 |
 
 ## Curso: MBA em Engenharia de Dados - PUC-SP
 - Disciplina: Engenharia de Dados
