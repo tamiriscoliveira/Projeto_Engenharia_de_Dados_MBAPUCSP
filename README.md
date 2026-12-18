@@ -2,7 +2,7 @@
 
 Projeto final de construção de um Data Lake
 
-## Lakehouse com Neon (PostgreSQL)com dois datasets e-commerce (Olist) e Fórmula 1
+## Lakehouse com Neon (PostgreSQL) com dois datasets e-commerce (Olist) e Fórmula 1
 
 Trabalho acadêmico que aplica a mesma arquitetura em dois datasets públicos do Kaggle:
 
